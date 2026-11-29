@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="580" viewBox="0 0 1600 580">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3faff"/><stop offset="1" stop-color="#dceff8"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#103d66"/><stop offset="1" stop-color="#176a98"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#103d66" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1600" height="580" fill="#fff"/>
+  <rect x="48" y="48" width="1504" height="484" rx="28" fill="url(#bg)"/>
+  <circle cx="1450" cy="122" r="182" fill="#27a9e0" opacity=".12"/>
+  <circle cx="1370" cy="486" r="168" fill="#103d66" opacity=".07"/>
+  <path d="M890 500h610" stroke="#9bcde2" stroke-width="2" opacity=".7"/>
+  <text x="112" y="130" fill="#103d66" font-family="DM Sans, Noto Sans Thai, sans-serif" font-size="15" font-weight="700" letter-spacing="1.3">SIAM K CONCRETE  ·  CAMPAIGN PREVIEW</text>
+  <rect x="112" y="157" width="205" height="34" rx="17" fill="#fff" stroke="#b9e5f5"/>
+  <circle cx="132" cy="174" r="5" fill="#27a9e0"/><text x="148" y="180" fill="#31536d" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="13" font-weight="700">แคมเปญตัวอย่าง · รอยืนยัน</text>
+  <text x="108" y="264" fill="#12334f" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="51" font-weight="800">วางแผนงานล่วงหน้า</text>
+  <text x="108" y="326" fill="#103d66" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="51" font-weight="800">ให้ทีมช่วยดูแล</text>
+  <text x="112" y="372" fill="#516b80" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="18">แจ้งประเภทงาน ปริมาณ และวันที่ต้องการใช้</text>
+  <text x="112" y="402" fill="#516b80" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="18">เพื่อให้ทีมช่วยตรวจสอบพื้นที่และรอบจัดส่ง</text>
+  <rect x="112" y="432" width="272" height="58" rx="29" fill="#103d66" filter="url(#shadow)"/>
+  <text x="248" y="468" text-anchor="middle" fill="#fff" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="17" font-weight="700">ขอให้ทีมช่วยประเมิน ↗</text>
+  <text x="405" y="467" fill="#637b8d" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="13">ตรวจสอบข้อมูลหน้างานก่อนยืนยัน</text>
+
+  <!-- Artwork: ready-mix truck, a concrete slab, and a planning card -->
+  <g transform="translate(916 154)">
+    <rect x="0" y="0" width="532" height="310" rx="24" fill="url(#sky)"/>
+    <path d="M0 218c92-53 164-28 250-63 94-37 172-22 282-71v226H0z" fill="#0b2b45" opacity=".45"/>
+    <path d="M52 264h410" stroke="#83d4fa" stroke-width="3" opacity=".8"/>
+    <path d="M80 246l42-52 74 0 36 52z" fill="#dceaf3" opacity=".95"/>
+    <path d="M95 242l33-40h57l29 40" fill="none" stroke="#27a9e0" stroke-width="7"/>
+    <!-- truck body -->
+    <rect x="115" y="169" width="172" height="56" rx="9" fill="#fff"/>
+    <path d="M287 184h62l44 41h-106z" fill="#eff8fc"/>
+    <path d="M306 191h36l22 22h-58z" fill="#103d66"/>
+    <rect x="99" y="217" width="291" height="18" rx="5" fill="#27a9e0"/>
+    <path d="M175 168c-35-8-44-45-22-66 20-20 57-18 73 6l20 30c12 18 4 38-18 40z" fill="#fff" stroke="#cde9f6" stroke-width="5"/>
+    <path d="M159 116c29 17 35 48 8 67M181 105c30 22 40 52 14 75" fill="none" stroke="#27a9e0" stroke-width="5"/>
+    <circle cx="158" cy="238" r="22" fill="#162d3e"/><circle cx="158" cy="238" r="9" fill="#dceaf3"/>
+    <circle cx="336" cy="238" r="22" fill="#162d3e"/><circle cx="336" cy="238" r="9" fill="#dceaf3"/>
+    <text x="117" y="205" fill="#103d66" font-family="DM Sans, sans-serif" font-size="13" font-weight="700">SIAM K</text>
+    <!-- planning checklist overlay -->
+    <g transform="translate(330 28)" filter="url(#shadow)">
+      <rect width="172" height="141" rx="17" fill="#fff"/>
+      <text x="18" y="29" fill="#103d66" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="14" font-weight="700">เตรียมข้อมูลงาน</text>
+      <circle cx="25" cy="54" r="8" fill="#eaf7fc"/><path d="M21 54l3 3 5-6" fill="none" stroke="#168ac0" stroke-width="2"/>
+      <text x="41" y="59" fill="#425c70" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="12">ประเภทงาน</text>
+      <circle cx="25" cy="82" r="8" fill="#eaf7fc"/><path d="M21 82l3 3 5-6" fill="none" stroke="#168ac0" stroke-width="2"/>
+      <text x="41" y="87" fill="#425c70" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="12">ปริมาณคอนกรีต</text>
+      <circle cx="25" cy="110" r="8" fill="#eaf7fc"/><path d="M21 110l3 3 5-6" fill="none" stroke="#168ac0" stroke-width="2"/>
+      <text x="41" y="115" fill="#425c70" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="12">วันและพื้นที่จัดส่ง</text>
+    </g>
+  </g>
+  <text x="916" y="497" fill="#496579" font-family="Noto Sans Thai, Sarabun, sans-serif" font-size="13">ข้อเสนอและรอบจัดส่งขึ้นอยู่กับการตรวจสอบหน้างาน</text>
+  <text x="1458" y="500" text-anchor="end" fill="#103d66" font-family="DM Sans, Arial, sans-serif" font-size="12" font-weight="700">DRAFT 01</text>
+</svg>
