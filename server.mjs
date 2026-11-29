@@ -67,4 +67,4 @@ const server=http.createServer(async(req,res)=>{
     const data=await readFile(target); res.writeHead(200,{'Content-Type':mime[path.extname(target)]||'application/octet-stream','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'same-origin'}); res.end(req.method==='HEAD'?undefined:data);
   } catch(err){ if(!res.headersSent)send(res,400,{error:err instanceof SyntaxError?'ข้อมูลคำขอไม่ถูกต้อง':'ระบบขัดข้อง กรุณาลองใหม่'}); else res.destroy(); }
 });
-server.listen(port,'127.0.0.1',()=>console.log(`Siam K prototype: http://localhost:${port}`));
+server.listen(port,'0.0.0.0',()=>console.log(`Siam K prototype listening on port ${port}`));

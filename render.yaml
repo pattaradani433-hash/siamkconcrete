@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: siamkconcrete
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: "node server.mjs"
+    healthCheckPath: /api/health
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false
